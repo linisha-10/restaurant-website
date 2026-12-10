@@ -1,6 +1,8 @@
-# 🍽️ Restaurant Website
+# 🍽️ Restaurant Online Ordering & Management System
 
-A full-stack restaurant website where customers can browse the menu, order food online and reserve tables, and where the admin can manage the whole restaurant from one dashboard.
+A full-stack restaurant web application that provides customers with a convenient online dining experience while enabling administrators to manage restaurant operations through a centralized dashboard.
+
+Customers can explore food menus, place orders online, reserve tables, and browse the restaurant gallery. Administrators can manage menus, orders, reservations, employees, attendance, and monitor sales performance.
 
 Built with the **MERN stack** (MongoDB, Express.js, React, Node.js).
 
