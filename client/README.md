@@ -1,126 +1,130 @@
-# Velvet Spoon - Restaurant Website & Admin Dashboard
+# 🍽️ Restaurant Website
 
-Velvet Spoon is a full-featured restaurant management system that includes both a modern frontend website for customers and a secure admin dashboard for managing everything from menu to staff and reservations.
+A full-stack restaurant website where customers can browse the menu, order food online and reserve tables, and where the admin can manage the whole restaurant from one dashboard.
 
----
-
-## Features
-
-###  **Customer Side (Frontend)**
--  Home Page
--  View Menu Items
--  Add to Cart & Place Orders
--  View Order Summary
--  Contact Page with Map & Details
--  Gallery Page
--  Reservation page
-
-###  **Admin Panel**
--  Dashboard Overview
--  Menu Management (Add/Edit/Delete Dishes)
--  Orders Management
--  Reservation Management (View/Update Table Availability by Date and Size) 
--  Staff Management (Add/Edit/Delete)
--  Settings Page (Profile, Change Password)
+Built with the **MERN stack** (MongoDB, Express.js, React, Node.js).
 
 ---
 
-##  Tech Stack
+## ✨ Features
 
-- **Frontend:** React (with Vite)
-- **Backend:** Node.js + Express
-- **Database:** MongoDB
-- **Authentication**: JWT
+### Customer side
+- **Menu** with search and category filters
+- **Online ordering** with a shopping cart and order confirmation
+- **Table reservations** online, including Brunch, Group Dining and Happy Hour bookings
+- **Gallery** showing the restaurant interior and staff
+- **Contact page** with operating hours and an enquiry form
+
+### Admin side
+- Secure **admin login and signup** (JWT authentication)
+- **Sales dashboard** with a summary of orders and revenue
+- **Menu management**: add, edit and delete dishes, with image upload
+- **Order management**: view and track customer orders
+- **Reservation management**: view bookings and table availability
+- **Staff management** and **employee attendance** tracking
+- **Settings** with password reset
 
 ---
 
-##  Authentication
+## 🛠️ Tech Stack
 
--  Sign Up / Login for Admin access
-- JWT-based secure login system
+| Part | Technologies |
+|------|--------------|
+| Frontend | React.js, Vite, CSS, Axios |
+| Backend | Node.js, Express.js |
+| Database | MongoDB (Mongoose) |
+| Authentication | JWT (JSON Web Tokens) |
+| Other | Nodemailer (emails), Multer (image uploads) |
 
+---
 
-## Frontend setup 
+## 📸 Screenshots
 
-- cd my-vite-app
-- npm install
-- npm run dev
+### Home Page
+![Home Page](screenshots/home.png)
 
-## Required Frontend Packages
-  npm install react
-  npm install react-dom
-  npm install react-router-dom
-  npm install axios
-  npm install react-icons
+### Menu
+![Menu](screenshots/menu.png)
 
-## Backend setup 
+### Cart
+![Cart](screenshots/cart.png)
 
-- cd backend
-- npm install
-- node server.js 
+### Reservation
+![Reservation](screenshots/reservation.png)
 
-   ### Requirements
-   - Node.js (v16+)
-   - npm 
+### Gallery
+![Gallery](screenshots/gallery.png)
 
-## Required Backend Packages
-   npm install express
-   npm install nodemailer
-   npm install dotenv
-   npm install cors
-   npm install mongoose
-   npm install body-parser
-   npm install multer
-   npm install bcrypt
-   npm install jsonwebtoken
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
+---
 
-## MongoDB Setup
-Update your .env file:
+## 📁 Project Structure
 
-- MONGO_URI=mongodb://127.0.0.1:27017/restaurant
+```
+restaurant/
+├── client/          # React + Vite frontend
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       └── context/
+└── server/          # Node + Express backend
+    ├── controllers/
+    ├── middleware/
+    ├── models/
+    ├── routes/
+    └── server.js
+```
 
+---
 
-## Admin Signup & Login
+## 🚀 Getting Started
 
-1. Admin Signup 
+### Prerequisites
+- Node.js (v18 or higher)
+- MongoDB (local installation or MongoDB Atlas)
 
-- Visit the Admin Signup page in your browser or in the footer section AdminLogin:  
-  `http://localhost:5173/admin/signup`
+### 1. Clone the repository
+```bash
+git clone https://github.com/linisha-10/restaurant-website.git
+cd restaurant-website
+```
 
-- Fill in the form with your **Name**, **Email**, and **Password**.
+### 2. Set up the server
+```bash
+cd server
+npm install
+```
 
-- Submit the form to create your admin account.
+Create a `.env` file inside the `server` folder:
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+EMAIL_USER=your_email_address
+EMAIL_PASS=your_email_app_password
+```
 
-- Upon successful signup, you will be redirected to the Login page.
+Start the server:
+```bash
+node server.js
+```
+The server runs on `http://localhost:5000`.
 
+### 3. Set up the client
+Open a new terminal:
+```bash
+cd client
+npm install
+npm run dev
+```
+The website opens at `http://localhost:5173`.
 
-### 2. Admin Login
+---
 
-- Visit the Admin Login page:  
-  `http://localhost:5173/admin/login`
+## 👩‍💻 Author
 
-- Enter your registered **Email** and **Password**.
-
-- Click **Login** to access the Admin Dashboard.
-
-
-###  Email Setup Guide
-
-To enable contact form emails:
-
-1. Use a Gmail account (e.g., `velvetspoon.restaurant@gmail.com`)
-
-2. Enable **2-Step Verification**
-3. Visit  [https://myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)
-
-4. Generate an **App Password**:
-   - Select **Mail**
-   - Choose **Windows Computer**
-
-5. Create a `.env` file inside the backend folder:
-
-```update in env
-EMAIL_USER=velvetspoon.restaurant@gmail.com
-EMAIL_PASS=your_16_character_app_password
-EMAIL_RECEIVER=velvetspoon.restaurant@gmail.com
+**Linisha A**
+- GitHub: [@linisha-10](https://github.com/linisha-10)
+- LinkedIn: [linisha10](https://www.linkedin.com/in/linisha10/)
