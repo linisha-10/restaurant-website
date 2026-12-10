@@ -1,0 +1,559 @@
+
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 16px;
+  }
+
+  .modal {
+    background: #fff;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 620px; 
+    max-height: 600px; 
+    padding: 24px;
+    overflow-y: auto;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+  }
+  .modal::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  .modal::-webkit-scrollbar-track {
+    background: #f5f0e6;
+    border-radius: 10px;
+  }
+
+  .modal::-webkit-scrollbar-thumb {
+    background-color: #bca18d;
+    border-radius: 10px;
+    border: 2px solid #f5f0e6;
+  }
+
+  .modal::-webkit-scrollbar-thumb:hover {
+    background-color: #a37e68;
+  }
+
+  .modal-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #a8372d;
+  }
+  .admin-menu-management {
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+  }
+
+  .menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+
+  .menu-header h2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 32px;
+  }
+
+  .add-dish-btn {
+    background-color: #b63313;
+    color: white;
+    border: none;
+    font-size: 15px;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+  }
+
+  .add-dish-btn:hover {
+    background-color: #a80000;
+  }
+
+  .admin-menu-form {
+    background: #fff9f4;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+  }
+
+  .form-title {
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 1rem;
+    font-size: 23px;
+    color: #751717ec;
+  }
+
+  .form-group {
+    margin-bottom: 1rem;
+  }
+
+  .form-group label {
+    font-family: 'Times New Roman', Times, serif;
+    display: block;
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #000000;
+    font-weight: lighter;
+  }
+  .field-box1{
+    background-color: #fdfcfc;
+    border: 1px solid #e3e1e1;
+
+  }
+  .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border-radius: 6px;
+    background-color: #fffaf7;
+  }
+  input.file-upload-button{
+    background-color: gray;
+    border-radius: 4px;
+  }
+
+  .image-preview {
+    margin-top: 0.5rem;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+  .submit-btn {
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 1rem;
+    font-size: 18px;
+    background-color: #b63313;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: lighter;
+    cursor: pointer;
+  }
+
+  .submit-btn:hover {
+    background-color: #6d4c41;
+  }
+
+  .menu-table {
+    margin-top: 2rem;
+  }
+
+  .menu-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .menu-table th,
+  .menu-table td {
+  
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e0d3c4;
+    color: #000000;
+  }
+  .food-btn{
+    background-color: white;
+    border: none;
+  }
+  .menu-table th {
+    background-color: #f0e4d7;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    font-size: 21px;
+  }
+  .menu-table td{
+      font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+    font-size: 16px;
+  }
+
+  .thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+
+  .empty1-text {
+  text-align: center;
+  padding: 60px 20px;
+  color: #777;
+  font-family: 'serif';
+  font-size: 21px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.4s ease-in-out;
+
+  }
+  .actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0.3rem;
+    border-radius: 4px;
+    transition: background 0.2s ease-in-out;
+  }
+
+  .action-btn.edit {
+    color: #4e342e;
+  }
+
+  .action-btn.delete {
+    color: #b71c1c;
+  }
+
+  .action-btn:hover {
+    background-color: #f2e8dc;
+  }
+  @keyframes fadeIn {
+    from {
+      transform: scale(0.95);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  .delete-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+  }
+
+  .delete1-modal {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  }
+
+  .modal-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .confirm1-btn {
+    background-color: rgb(177, 5, 5);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .cancel1-btn {
+    background-color: rgb(208, 208, 208);
+    color: rgb(44, 44, 44);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  .pagination-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .pagination-controls span {
+    font-weight: bold;
+    margin-top: 40px;
+  }
+  .page{
+      background-color: rgb(177, 11, 11);
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: lighter;
+      font-size: 18px;
+      color: white;
+      width: 100px;
+      height: 35px;
+      border: none;
+      border-radius: 0;
+        margin-top: 40px;
+
+  }
+  .page1{
+    background-color: rgb(177, 11, 11);
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: lighter;
+      font-size: 18px;
+      color: white;
+      width: 100px;
+      height: 35px;
+      border: none;
+      border-radius: 0;
+        margin-top: 40px;
+
+    }
+  .search-wrapper {
+    position: relative;
+    width: 1000px;
+    margin-bottom: 1.5rem;
+  }
+
+  .search-box1 {
+    width: 100%;
+    padding: 22px 50px 20px 35px; 
+    font-size: 17px;
+    border-radius: 8px;
+    background-color: #f9f1eb;
+    font-family: 'Times New Roman', Times, serif;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s ease;
+
+  }
+
+  .search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #66240f;
+    font-size: 18px;
+    pointer-events: none; 
+  }
+
+@media (max-width: 1200px) {
+  .search-wrapper {
+    width: 100%;
+  }
+}
+
+@media (max-width: 992px) {
+  .menu-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .menu-header h2 {
+    font-size: 28px;
+  }
+
+  .add-dish-btn {
+    align-self: flex-end;
+  }
+
+  .menu-table table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-menu-management {
+    padding: 1rem;
+  }
+
+  .modal {
+    width: 95%;
+    max-height: 90vh;
+    padding: 16px;
+  }
+
+  .form-group {
+    margin-bottom: 0.8rem;
+  }
+
+  .form-group label {
+    font-size: 15px;
+  }
+
+  .field-box1, 
+  .form-group textarea,
+  .form-group select {
+    padding: 0.6rem;
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    padding: 0.5rem 1rem;
+    font-size: 16px;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 0.6rem;
+    font-size: 14px;
+  }
+
+  .thumb {
+    width: 50px;
+    height: 50px;
+  }
+
+
+  .search-icon {
+    font-size: 16px;
+  }
+
+  .pagination-controls {
+    gap: 10px;
+  }
+
+  .page, .page1 {
+    width: 80px;
+    height: 30px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-menu-form {
+    padding: 1rem;
+  }
+
+  .form-title {
+    font-size: 20px;
+  }
+
+  .menu-header h2 {
+    font-size: 26px;
+  }
+
+  .add-dish-btn {
+    font-size: 14px;
+    padding: 0.5rem 1rem;
+  }
+
+  .menu-table th {
+    font-size: 18px;
+    height: 67px;
+  }
+
+  .menu-table td {
+    font-size: 15px;
+    word-break: break-word;
+  }
+
+  .delete1-modal p {
+    font-size: 18px;
+  }
+
+  .confirm1-btn, 
+  .cancel1-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .form-group > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .modal-actions {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .modal-actions button {
+    width: 30% !important;
+  }
+}
+@media (max-width: 480px) {
+  .menu-table table {
+    display: block;
+  }
+
+  .menu-table thead {
+    display: none;
+  }
+
+  .menu-table tbody {
+    display: block;
+  }
+
+  .menu-table tr {
+    display: block;
+    margin-bottom: 1rem;
+    border: 1px solid #e0d3c4;
+    border-radius: 8px;
+    padding: 0.5rem;
+  }
+
+  .menu-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+    border: none;
+    font-size: 14px;
+  }
+
+  .menu-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    margin-right: 1rem;
+    color: #6d4c41;
+    font-family: 'Times New Roman', Times, serif;
+  }
+
+  .menu-table td:last-child {
+    border-bottom: none;
+  }
+
+  .actions {
+    justify-content: flex-end;
+  }
+
+  .menu-table td:nth-child(1)::before { content: "Image"; }
+  .menu-table td:nth-child(2)::before { content: "Name"; }
+  .menu-table td:nth-child(3)::before { content: "Description"; }
+  .menu-table td:nth-child(4)::before { content: "Price"; }
+  .menu-table td:nth-child(5)::before { content: "Cuisine"; }
+  .menu-table td:nth-child(6)::before { content: "Category"; }
+  .menu-table td:nth-child(7)::before { content: "Tags"; }
+  .menu-table td:nth-child(8)::before { content: "Actions"; }
+}

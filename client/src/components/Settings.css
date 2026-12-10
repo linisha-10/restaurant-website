@@ -1,0 +1,619 @@
+.admin-settings-container.full-screen {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-settings-section {
+  border-bottom: 1px solid #eee;
+  padding: 30px 0;
+}
+
+.admin-settings-section:last-child {
+  border-bottom: none;
+}
+
+.admin-settings-section h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.admin-settings-profile {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.admin-settings-image-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.admin-settings-profile-image,
+.admin-settings-avatar-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+}
+
+.admin-settings-image-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-settings-upload-btn,
+.admin-settings-delete-btn {
+  padding: 8px 14px;
+  color: rgb(29, 24, 24);
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: underline;
+  border: none;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+.admin-settings-delete-btn{
+    background-color: white;
+    font-size: 17px;
+}
+.admin-settings-fields {
+  flex: 1;
+  margin-left: 180px;
+  min-width: 280px;
+  max-width: 400px;
+}
+
+.admin-settings-field-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.admin-settings-field-group label {
+    font-family: 'Times New Roman', Times, serif;
+   font-size: 18px;
+  font-weight: lighter;
+  margin-bottom: 6px;
+}
+
+.admin-settings-field-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+
+  background: #f8f5f2;
+  width: 100%;
+}
+
+.admin-settings-password-btn1 {
+  margin-top: 12px;
+  background: #9f4444;
+  color: white;
+  border: none;
+  margin-left: 446px;
+  width: 150px;
+  height: 40px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+.admin-settings-logout-btn{
+    margin-top: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: lighter;
+  background: #b52121;
+  color: white;
+  border: none;
+  width: 150px;
+  height: 40px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.admin-settings-password-btn:hover,
+.admin-settings-logout-btn:hover {
+  background: #c93232;
+}
+
+.admin-settings-toggle-group {
+  margin-top: 10px;
+  font-size: 16px;
+}
+.save-btn{
+  background-color: rgb(159, 51, 51);
+  width: 90px;
+  height: 40px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 17px;
+}
+.admin-settings-section p {
+  font-size: 16px;
+  color: #444;
+  margin: 5px 0;
+}
+.gap{
+    margin-right: 8px;
+}
+.admin-settings-save-btn {
+  margin-top: 20px;
+  background: #7e4343;
+  color: white;
+  border: none;
+  width: 150px;
+  height: 40px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 250px;
+  transition: background 0.3s ease;
+}
+
+.admin-settings-save-btn:hover {
+  background: #9c4c4c;
+}
+.reset-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.reset-modal {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  position: relative;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.reset-modal img {
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.reset-modal-heading {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #1d1d1d;
+}
+
+.reset-modal .reset-modal-input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.reset-modal .reset-modal-input-group label {
+  font-family: 'Times New Roman', Times, serif;
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #313030;
+}
+
+.reset-modal .reset-modal-input-group input {
+  width: 100%;
+  padding: 13px 12px;
+  font-size: 16px;
+  border: 1px solid #e2dfdf;
+  border-radius: 8px;
+  outline: none;
+  font-weight: lighter;
+  font-family: 'Times New Roman', Times, serif;
+  transition: border 0.3s ease;
+}
+
+.reset-modal .reset-modal-input-group input:focus {
+  border-color: #4caf50;
+}
+
+.reset-modal .reset-modal-password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.reset-modal .reset-modal-password-wrapper input {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.reset-modal .reset-modal-eye-icon {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  color: #555;
+  font-size: 18px;
+}
+
+.reset-modal-button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.reset-modal-button-group button {
+  margin-top: 15px;
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.reset-modal-save-btn:hover {
+  background-color: #9f3232; 
+}
+
+
+.reset-modal-save-btn {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 15px;
+  background-color: #ab2c2c;
+  color: white;
+}
+
+.reset-modal-cancel-btn {
+  background-color: #e1dfdf;
+  color: rgb(8, 8, 8);
+}
+.reset-modal-cancel-btn:hover {
+  background-color: #d2d0d0; /
+}
+.personal-detail-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.personal-detail-row label {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  margin-bottom: 5px;
+  color: #000000;
+  font-size: 19px;
+}
+
+.personal-detail-row input {
+  width: 500px;
+  padding: 14px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #333;
+  font-family: 'Times New Roman', Times, serif;
+}
+.edit-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  float: right;
+  margin-left: 10px;
+  color: #007bff;
+}
+
+.details-view p {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #444;
+}
+.restaurant-section {
+  margin-bottom: 2rem;
+  border-radius: 12px;
+}
+
+.restaurant-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.restaurant-header h2 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size:32px;
+  font-weight: lighter;
+  color: #1d1d1d;
+}
+
+.restaurant-edit-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: #007bff;
+}
+
+.restaurant-details p {
+  margin: 6px 0;
+  font-size: 1rem;
+  color: #444;
+}
+.restaurant-edit-form label{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 19px;
+  
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.restaurant-edit-form input {
+  margin-top: 5px;
+  width: 500px;
+  padding: 14px;
+  margin-bottom: 2px;
+  border-radius: 6px;
+  font-size: 17px;
+  font-family: 'Times New Roman', Times, serif;
+  
+}
+
+.restaurant-edit-form button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color:  #ab2c2c;
+  color: #fff;
+  border: none;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: lighter;
+}
+
+.restaurant-edit-form button:hover {
+  background-color: #b74b4b;
+}
+
+.logout-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.logout-modal-content {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.logout-modal-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.logout-confirm-btn {
+  flex: 1;
+  background-color: #c31f30;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.logout-cancel-btn {
+  flex: 1;
+  background-color: #acaeb0;
+  color: rgb(17, 16, 16);
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.logout-confirm-btn:hover {
+  background-color: #de4050;
+}
+
+.logout-cancel-btn:hover {
+  background-color: #cfd0d1;
+}
+
+@media (max-width: 1200px) {
+  .admin-settings-container.full-screen {
+    padding: 30px;
+  }
+  
+  .admin-settings-fields {
+    margin-left: 100px;
+  }
+}
+
+@media (max-width: 992px) {
+  .admin-settings-profile {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .admin-settings-fields {
+    margin-left: 0;
+    max-width: 100%;
+  }
+  
+  .personal-detail-row input,
+  .restaurant-edit-form input {
+    width: 100%;
+  }
+  
+  .admin-settings-save-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  .admin-settings-container.full-screen {
+    padding: 20px;
+    margin: 20px auto;
+  }
+  
+  .admin-settings-section h2 {
+    font-size: 24px;
+  }
+  
+  .admin-settings-profile-image,
+  .admin-settings-avatar-placeholder {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .personal-detail-row,
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .personal-detail-row label,
+  .restaurant-edit-form label,
+  .reset-modal-input-group label {
+    font-size: 16px;
+  }
+  
+  .personal-detail-row input,
+  .restaurant-edit-form input,
+  .reset-modal-input-group input {
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+  
+  .restaurant-header h2 {
+    font-size: 24px;
+  }
+  
+  .admin-settings-logout-btn,
+  .save-btn,
+  .reset-modal-button-group button {
+    width: 100%;
+    height: 45px;
+    font-size: 16px;
+  }
+  
+  .reset-modal {
+    padding: 20px;
+  }
+}
+
+
+@media (max-width: 576px) {
+  .admin-settings-container.full-screen {
+    padding: 15px;
+  }
+  
+  .admin-settings-section {
+    padding: 20px 0;
+  }
+  
+  .admin-settings-section h2 {
+    font-size: 22px;
+  }
+  
+  .admin-settings-image-buttons {
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .admin-settings-upload-btn,
+  .admin-settings-delete-btn {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .reset-modal-heading {
+    font-size: 20px;
+  }
+  
+  .reset-modal-button-group {
+    flex-direction: column;
+  }
+  
+  .details-view p,
+  .restaurant-details p {
+    font-size: 14px;
+  }
+  
+  .edit-btn,
+  .restaurant-edit-button {
+    font-size: 18px;
+  }
+  .admin-settings-image-buttons {
+    flex-direction: row !important; 
+    gap: 8px;
+  }
+  
+  .admin-settings-upload-btn,
+  .admin-settings-delete-btn {
+    padding: 6px 12px;
+    font-size: 17px;
+    flex: 1 !important; 
+  
+  }
+}
+@media (max-width: 576px) {
+  .reset-modal-button-group {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .reset-modal-save-btn,
+  .reset-modal-cancel-btn {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+}

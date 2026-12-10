@@ -1,0 +1,23 @@
+.offer1-hero {
+  background: linear-gradient(90deg, #882f19, #ffc293);
+  color: white;
+  text-align: center;
+  padding: 60px 20px 40px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+.reserve-now-btn {
+  background-color: #a84343ff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.reserve-now-btn:hover {
+  background-color: #d35656; 
+  transform: scale(1.05);    
+}

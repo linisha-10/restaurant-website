@@ -1,0 +1,244 @@
+.offer-detail-container {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fffaf5;
+  color: #2d2d2d;
+  padding-bottom: 40px;
+}
+.offer-hero {
+  background: linear-gradient(90deg, #f66b49, #feb47b);
+  color: white;
+  text-align: center;
+  padding: 60px 20px 40px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+
+.offer1-icon {
+  font-size: 80px;
+  margin-bottom: 15px;
+}
+
+.offer-hero h1 {
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.offer-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.offer-section {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  padding: 30px;
+  margin-bottom: 25px;
+}
+
+.offer-section h2 {
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 23px;
+  margin-bottom: 10px;
+  color: #000000;
+  display: flex;
+  font-weight: lighter;
+  align-items: center;
+  gap: 10px;
+}
+
+.offer-section p, .offer-section ul {
+  font-size: 20px;
+  line-height: 1.6;
+  color: gray;
+}
+
+.offer-section ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.offer-section li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.reserve-button-wrapper {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.reserve-btn {
+  margin-top: 40px;
+  background-color: #ff7e5f;
+  color: white;
+  padding: 14px 32px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.reserve-btn:hover {
+  background-color: #e05a3f;
+}
+.happy-hour-slider {
+  overflow: hidden;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.slider-track {
+  display: flex;
+  gap: 20px;
+  animation: scroll-left 30s linear infinite;
+  width: max-content;
+}
+
+.gallery-card {
+  width: 220px;
+  height: 190px;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  background: #fff;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card img {
+width: 220px;         
+  height: 190px;        
+  object-fit: cover;    
+  border-radius: 10px;  
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);   transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: scale(1.05);
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.happy-hour-slider {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  height: 220px;
+}
+
+.slider-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+.gallery-card {
+  flex: 0 0 auto;
+  width: 200px;
+  height: 200px;
+  margin-right: 16px;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.slider-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .happy-hour-slider {
+    height: 180px; 
+  }
+  
+  .slider-track {
+    gap: 12px;
+  }
+  
+  .gallery-card {
+    width: 150px ; 
+    height: 150px ; 
+  }
+  
+  .gallery-card img {
+    width: 150px ;
+    height: 150px !;
+  }
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .happy-hour-slider {
+    height: 150px; 
+  }
+  
+  .gallery-card {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .gallery-card img {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .slider-track {
+    animation-duration: 40s; 
+  }
+}
+@media (max-width: 320px) {
+  .happy-hour-slider {
+    height: 130px;
+  }
+  
+  .gallery-card {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .gallery-card img {
+    width: 100px;
+    height: 100px;
+  }
+}

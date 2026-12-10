@@ -1,0 +1,125 @@
+.special-offers {
+  background-color: #f7f4ef;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.special-offers h2 {
+  font-size: 45px;
+  font-weight: lighter;
+  margin-bottom: 40px;
+  font-family: 'Times New Roman', serif;
+  color:black;
+}
+
+.offer-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-bottom: 50px;
+  
+}
+
+.offer-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  width: 360px;
+  box-shadow: 0px 2px 4px 1px rgba(0, 0, 0, 0.25);
+  background: #FFFFFF;
+
+}
+
+.offer-icon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.offer-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.offer-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-family: 'Times New Roman', serif;
+  color:rgb(34, 31, 31);
+  margin:3px 0;
+}
+
+.offer-card p {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 18px;
+  color: #8b8585;
+  margin: 3px 0;
+  line-height: 1.9;
+}
+
+.reserve-button {
+  background-color: #d2be99;
+  color: black;
+  padding: 20px 10px;
+  font-size: 19px;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Times New Roman', serif;
+  cursor: pointer;
+  gap: 5px;
+  display: inline-flex;
+  align-items:center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease;
+  width:200px;  
+}
+
+.reserve-button:hover {
+  background-color: #a28d67;
+}
+
+.reserve-button img {
+  margin-left: 8px;
+  width: 23px;
+  height: 20px;
+}
+.offer-card {
+  background-color: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.offer-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.offer-card:hover .offer-icon {
+  transform: scale(1.1);
+}
+
+.offer-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.offer-icon img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1);
+}

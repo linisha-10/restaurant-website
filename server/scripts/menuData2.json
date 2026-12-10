@@ -1,0 +1,358 @@
+[
+    {
+      "name": "Cheeseburger Deluxe",
+      "image": "images/Burger.png",
+      "description": "Classic American cheeseburger with lettuce, tomato, and cheddar cheese.",
+      "price": 9.99,
+      "tags": ["non-vegetarian"],
+      "category": "main course",
+      "cuisine": "American"
+    },
+    {
+      "name": "Margarita Pizza",
+      "image": "images/pizza.png",
+      "description": "Traditional Italian pizza topped with fresh basil, mozzarella, and tomato sauce.",
+      "price": 11.50,
+      "tags": ["vegetarian"],
+      "category": "main course",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Pad Thai",
+      "image": "images/pad.png",
+      "description": "Thai stir-fried rice noodles with shrimp, peanuts, and tamarind sauce.",
+      "price": 12.00,
+      "tags": ["non-vegetarian", "gluten-free"],
+      "category": "main course",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "French Onion Soup",
+      "image": "images/soup.png",
+      "description": "Savory soup topped with melted gruyère and toasted bread.",
+      "price": 7.25,
+      "tags": ["vegetarian"],
+      "category": "appetizer",
+      "cuisine": "French"
+    },
+    {
+      "name": "Caesar Salad",
+      "image": "images/salad.png",
+      "description": "Crisp romaine with Caesar dressing, parmesan, and croutons.",
+      "price": 8.75,
+      "tags": ["vegetarian"],
+      "category": "appetizer",
+      "cuisine": "American"
+    },
+    {
+      "name": "Spaghetti Carbonara",
+      "image": "images/spaghetti.png",
+      "description": "Creamy Italian pasta with pancetta, egg, and cheese.",
+      "price": 13.99,
+      "tags": ["non-vegetarian"],
+      "category": "main course",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Green Curry",
+      "image": "images/green.png",
+      "description": "Spicy Thai green curry with vegetables and coconut milk.",
+      "price": 12.50,
+      "tags": ["vegetarian", "spicy"],
+      "category": "main course",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "Croque Monsieur",
+      "image": "images/croque.png",
+      "description": "Classic French toasted ham and cheese sandwich.",
+      "price": 10.25,
+      "tags": ["non-vegetarian"],
+      "category": "appetizer",
+      "cuisine": "French"
+    },
+    {
+      "name": "Iced Lemon Tea",
+      "image": "images/lemon.png",
+      "description": "Refreshing iced tea with lemon flavor.",
+      "price": 3.50,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "American"
+    },
+    {
+      "name": "Tiramisu",
+      "image": "images/tiramisu.png",
+      "description": "Classic Italian coffee-flavored dessert.",
+      "price": 6.00,
+      "tags": ["vegetarian"],
+      "category": "appetizer",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Tom Yum Soup",
+      "image": "images/tom.png",
+      "description": "Spicy and sour Thai soup with shrimp and mushrooms.",
+      "price": 8.99,
+      "tags": ["non-vegetarian", "spicy", "gluten-free"],
+      "category": "appetizer",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "French Baguette Sandwich",
+      "image": "images/sandwich.png",
+      "description": "Crispy baguette with ham, cheese, and butter.",
+      "price": 9.50,
+      "tags": ["non-vegetarian"],
+      "category": "main course",
+      "cuisine": "French"
+    },
+    {
+      "name": "Espresso",
+      "image": "images/espresso.png",
+      "description": "Strong and rich Italian espresso shot.",
+      "price": 2.75,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "BBQ Ribs",
+      "image": "images/ribs.png",
+      "description": "Slow-cooked American-style barbecue ribs.",
+      "price": 15.99,
+      "tags": ["non-vegetarian", "gluten-free"],
+      "category": "main course",
+      "cuisine": "American"
+    },
+    {
+      "name": "Spring Rolls",
+      "image": "images/rolls.png",
+      "description": "Thai crispy vegetarian spring rolls with sweet chili sauce.",
+      "price": 6.25,
+      "tags": ["vegetarian", "spicy"],
+      "category": "appetizer",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "Mac and Cheese",
+      "image": "images/mac.png",
+      "description": "Classic American macaroni in creamy cheese sauce.",
+      "price": 9.00,
+      "tags": ["vegetarian"],
+      "category": "main course",
+      "cuisine": "American"
+    },
+    {
+      "name": "Caprese Salad",
+      "image": "images/caprese.png",
+      "description": "Fresh Italian salad with mozzarella, tomatoes, and basil.",
+      "price": 7.99,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "appetizer",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Thai Milk Tea",
+      "image": "images/milktea.png",
+      "description": "Sweet and creamy Thai-style iced milk tea.",
+      "price": 4.00,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "Quiche Lorraine",
+      "image": "images/quiche.png",
+      "description": "Savory French tart with bacon, cheese, and eggs.",
+      "price": 9.75,
+      "tags": ["non-vegetarian"],
+      "category": "main course",
+      "cuisine": "French"
+    },
+    {
+      "name": "Cola",
+      "image": "images/cola.png",
+      "description": "Chilled and fizzy cola drink.",
+      "price": 2.50,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "American"
+    },
+    {
+      "name": "Fettuccine Alfredo",
+      "image": "images/alferdo.png",
+      "description": "Creamy Italian pasta with parmesan and garlic.",
+      "price": 12.75,
+      "tags": ["vegetarian"],
+      "category": "main course",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Chicken Satay",
+      "image": "images/chicken.png",
+      "description": "Grilled Thai chicken skewers with peanut sauce.",
+      "price": 10.50,
+      "tags": ["non-vegetarian", "gluten-free"],
+      "category": "appetizer",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "Ratatouille",
+      "image": "images/ratatouille.png",
+      "description": "Classic French vegetable stew with herbs.",
+      "price": 11.25,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "main course",
+      "cuisine": "French"
+    },
+    {
+      "name": "Strawberry Milkshake",
+      "image": "images/strawberry.png",
+      "description": "Creamy milkshake blended with real strawberries.",
+      "price": 4.75,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "American"
+    },
+    {
+      "name": "Bruschetta",
+      "image": "images/bruschetta.png",
+      "description": "Italian grilled bread with tomato and basil topping.",
+      "price": 6.00,
+      "tags": ["vegetarian"],
+      "category": "appetizer",
+      "cuisine": "Italian"
+    },
+    {
+      "name": "Thai Basil Chicken",
+      "image": "images/thaibassil.png",
+      "description": "Spicy stir-fried chicken with Thai basil and garlic.",
+      "price": 11.99,
+      "tags": ["non-vegetarian", "spicy"],
+      "category": "main course",
+      "cuisine": "Thai"
+    },
+    {
+      "name": "French Crepes",
+      "image": "images/crepes.png",
+      "description": "Soft French pancakes with sweet or savory fillings.",
+      "price": 7.50,
+      "tags": ["vegetarian"],
+      "category": "appetizer",
+      "cuisine": "French"
+    },
+    {
+      "name": "Hot Chocolate",
+      "image": "images/hotchocolate.png",
+      "description": "Rich and warm chocolate drink with whipped cream.",
+      "price": 3.99,
+      "tags": ["vegetarian", "gluten-free"],
+      "category": "beverage",
+      "cuisine": "American"
+    },
+    {
+      "name": "Lobster Thermidor",
+      "image": "images/lobster.png",
+      "description": "French lobster dish with creamy white wine sauce.",
+      "price": 22.50,
+      "tags": ["non-vegetarian", "gluten-free"],
+      "category": "main course",
+      "cuisine": "French"
+    },
+    
+        {
+          "name": "Choux pastry",
+          "image": "images/itian.png",
+          "description": "Classic Italian dessert with layers of espresso-soaked ladyfingers and mascarpone cream.",
+          "price": 6.50,
+          "tags": ["vegetarian"],
+          "category": "dessert",
+          "cuisine": "Italian"
+        },
+        {
+          "name": "Chocolate Lava Cake",
+          "image": "images/lava-cake.png",
+          "description": "Rich American chocolate cake with a molten chocolate center.",
+          "price": 5.99,
+          "tags": ["vegetarian"],
+          "category": "dessert",
+          "cuisine": "American"
+        },
+        {
+          "name": "Creme Brulee",
+          "image": "images/creme.png",
+          "description": "Classic French dessert with a creamy vanilla custard base and caramelized sugar topping.",
+          "price": 7.00,
+          "tags": ["vegetarian", "gluten-free"],
+          "category": "dessert",
+          "cuisine": "French"
+        },
+        {
+          "name": "Mango Sticky Rice",
+          "image": "images/mango.png",
+          "description": "Traditional Thai dessert of sweet sticky rice served with ripe mango and coconut milk.",
+          "price": 5.50,
+          "tags": ["vegetarian", "gluten-free"],
+          "category": "dessert",
+          "cuisine": "Thai"
+        },
+        {
+          "name": "Cannoli",
+          "image": "images/cannoli.png",
+          "description": "Italian pastry shells filled with sweet ricotta cheese and chocolate chips.",
+          "price": 4.75,
+          "tags": ["vegetarian"],
+          "category": "dessert",
+          "cuisine": "Italian"
+        },
+        {
+          "name": "Apple Pie",
+          "image": "images/apple.png",
+          "description": "Warm American pie filled with spiced apples and a flaky crust.",
+          "price": 5.25,
+          "tags": ["vegetarian"],
+          "category": "dessert",
+          "cuisine": "American"
+        },
+        {
+          "name": "Profiteroles",
+          "image": "images/profiteroles.png",
+          "description": "French choux pastry puffs filled with cream and topped with chocolate.",
+          "price": 6.25,
+          "tags": ["vegetarian"],
+          "category": "dessert",
+          "cuisine": "French"
+        },
+        {
+          "name": "Coconut Ice Cream",
+          "image": "images/coconut.png",
+          "description": "Creamy Thai-style coconut milk ice cream, often served in a coconut shell.",
+          "price": 4.50,
+          "tags": ["vegetarian", "gluten-free"],
+          "category": "dessert",
+          "cuisine": "Thai"
+        },
+        {
+          "name": "Iced Caramel Latte",
+          "image": "images/drink.png",
+          "description": "Chilled espresso blended with milk and sweet caramel syrup, served over ice.",
+          "price": 5.25,
+          "tags": ["gluten-free"],
+          "category": "beverages",
+          "cuisine": "American"
+        },
+        {
+          "name": "Sparkling Berry Fizz",
+          "image": "images/berry.png",
+          "description": "A fizzy blend of mixed berries, soda, and mint for a refreshing kick.",
+          "price": 4.50,
+          "tags": [ "gluten-free"],
+          "category": "beverages",
+          "cuisine": "French"
+        }
+        
+      ]
+      
+  
+  

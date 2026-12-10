@@ -1,0 +1,445 @@
+
+.menu-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  background-color: #fdfaf6;
+
+}
+
+.menu-card {
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  background: #ffffff;
+  box-shadow: 0px 2px 4px 1px rgba(0, 0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  font-family:'Times New Roman', Times, serif; 
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+  padding-top: 0.5rem;
+}
+
+.title-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.2rem;
+}
+
+.title-price h3 {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #222;
+  font-family:'Times New Roman', Times, serif; 
+  font-weight:200;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #c0392b;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #9b9797;
+  margin: 0.5rem 0 1rem;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.details-btn {
+  width: 100%;
+  padding: 0.5rem;
+  background-color: #c0392b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.details-btn:hover {
+  background-color: #a93226;
+}
+
+.eye-icon {
+  font-size: 1rem;
+}
+
+.tags-container {
+  margin-bottom: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  font-family: 'Poppins', sans-serif;
+}
+
+.tag-badge.vegetarian,
+.tag-badge.non-vegetarian,
+.tag-badge.spicy,
+.tag-badge.gluten-free {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+.no-dishes-wrapper {
+ width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.no-dishes-message {
+  text-align: center;
+  color: #888;
+  font-family: 'Times New Roman', serif;
+}
+
+.no-dishes-icon {
+  font-size: 60px;
+  color: #944415;
+  margin-bottom: 15px;
+}
+
+.no-dishes-message h3 {
+  font-weight: lighter;
+  font-size: 26px;
+  margin-bottom: 6px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.no-dishes-message p {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 22px;
+  color: #917c7c;
+}
+.dish-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.dish-modal-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 500px;
+  position: relative;
+  animation: zoomIn 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+.modal-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.modal-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.modal-price {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.2rem;
+  color: #c0392b;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.modal-desc {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1rem;
+  color: #807d7d;
+  margin-bottom: 1rem;
+}
+
+.modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.close-modal {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 1.8rem;
+  color: #888;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.modal-cuisine {
+  margin-bottom: 13px;
+  margin-left: 150px;
+  font-size: 1rem;
+  color: #333;
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.fade-out {
+  animation: fadeOut 0.3s forwards;
+}
+
+.zoom-out {
+  animation: zoomOut 0.3s forwards;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 1;
+  }
+  to {
+    background: rgba(0, 0, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes zoomOut {
+  from {
+    transform: scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+}
+.addtocard{
+  margin-top: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 15px;
+  color: white;
+  background-color: #d32f20;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 22px;
+}
+.image-wrapper {
+  position: relative;
+}
+
+.food-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.star-badge {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgb(255, 255, 255);
+  color: #151515;
+  padding: 2px 7px;
+  font-size: 14px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+  z-index: 5;
+}
+.menu-card {
+  position: relative;
+}
+@media (max-width: 768px) {
+  .menu-cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 18px !important;
+    padding:5px !important;
+    justify-items: center; 
+  }
+
+  .menu-card {
+    width: 100%; 
+    max-width: 220px; 
+    margin: 0; 
+  }
+
+  .menu-card img {
+    height: 150px;
+  }
+
+  .title-price h3 {
+    font-size: 1rem; 
+  }
+
+  .price {
+    font-size: 0.9rem; 
+  }
+
+  .desc {
+    font-size: 0.8rem; 
+    margin: 0.3rem 0;
+  }
+
+  .details-btn {
+    padding: 0.4rem;
+    font-size: 0.8rem;
+  }
+
+  .tag-badge {
+    font-size: 0.65rem;
+    padding: 2px 6px;
+  }
+
+  .no-dishes-wrapper {
+    margin-left: 0;
+    margin-top: 100px;
+    grid-column: 1 / -1; 
+    text-align: center;
+  }
+
+  .no-dishes-icon {
+    font-size: 40px;
+  }
+
+  .no-dishes-message h3 {
+    font-size: 1.3rem;
+  }
+
+  .no-dishes-message p {
+    font-size: 1rem;
+  }
+
+  .dish-modal-content {
+    width: 95%;
+    max-width: none;
+    padding: 1.5rem;
+    border-radius: 12px 12px 0 0;
+    position: fixed;
+    bottom: 0;
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+
+  .modal-image {
+    max-height: 200px;
+  }
+
+  .modal-title {
+    font-size: 1.3rem;
+  }
+
+  .modal-price {
+    font-size: 1.1rem;
+  }
+
+  .modal-desc {
+    font-size: 0.9rem;
+  }
+
+  .modal-cuisine {
+    margin-left: 0;
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+
+  .addtocard {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 768px) {
+
+  .no-dishes-wrapper {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+    padding: 20px;
+  }
+
+  .no-dishes-message {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .no-dishes-icon {
+    font-size: 40px;
+  }
+
+  .no-dishes-message h3 {
+    font-size: 1.3rem;
+  }
+
+  .no-dishes-message p {
+    font-size: 1rem;
+  }
+}

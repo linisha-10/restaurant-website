@@ -1,0 +1,499 @@
+.operating-hours-wrapper {
+  background:rgba(254, 252, 248, 1);
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 800px;
+  margin: 30px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  font-family: 'Times New Roman', serif;
+  
+
+}
+
+.operating-hours h2 {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 29px;
+  color: #905018;
+  margin-bottom: 5px;
+}
+
+.closed-msg {
+  font-family: 'Times New Roman', Times, serif;
+  color: #999;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+.hours-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #eee;
+}
+
+.hour-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.day-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.clock-icon {
+  color: #c0a16b;
+}
+
+.today {
+  background-color: #f9f2ea;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.today-badge {
+  background: #7d3b00;
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  margin-left: 8px;
+}
+
+.time {
+  font-family: 'Times New Roman', Times, serif;
+  color: #504f4e;
+  font-weight: lighter;
+}
+
+.important-notes {
+  margin-top: 40px;
+}
+
+.important-notes h3 {
+  color: #7d3b00;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.note-card {
+  
+  background-color:  rgba(253, 250, 248, 1);
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+  margin-bottom: 15px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  height: 90px;
+  padding-left: 20px;
+  
+}
+
+.note-icon {
+  font-size: 20px;
+  color: #d39e66;
+  margin-top: 25px;
+}
+
+.note-card p {
+  margin-top: 5px;
+  font-size: 11px;
+  color: #666;
+}
+
+.bottom-call-box {
+  background: rgba(253, 250, 248, 1);
+  border-radius: 10px;
+  padding: 15px 20px;
+  text-align: center;
+  font-size: 11px;
+  color: #6c6c6c;
+  border: 1px solid #f0eae1;
+   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+   margin-bottom: 15px;
+    gap: 15px;
+}
+
+.phone {
+  margin-top: 5px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #956932;
+  font-weight: lighter;
+}
+
+
+.message-form-section {
+  margin-bottom: 50px;
+
+  background-color: #fefcf9;
+  padding: 40px 20px;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+}
+
+.message-form-section h2 {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 42px;
+  color: #964b00;
+  margin-bottom: 10px;
+}
+
+.message-form-section p {
+  color: #5a3333cc;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.message-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  text-align: left;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input,
+select,
+textarea {
+
+  padding: 16px;
+  font-size: 15px;
+  border-radius: 8px;
+  background: #f6f1ed;
+  outline: none;
+  border:none;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.char-count {
+  font-family: 'Times New Roman', Times, serif;
+  text-align: right;
+  font-size: 16px;
+  color: #6c5353;
+  margin-top: 5px;
+}
+.submit-btn-wrapper {
+  display: flex;
+  justify-content: flex-end; /* Pushes button to the right */
+  margin-top: 20px;
+  width: 100%;
+}
+
+.submit1-btn {
+  background-color: #7d3b00;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-family: sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s;
+}
+
+.submit1-btn:hover {
+  background-color: #9e5222;
+}
+.bottom-note {
+  font-size: 13px;
+  color: #555;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.bottom-note a {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 12px;
+  color: #a34800;
+  text-decoration: underline;
+}
+
+hr {
+  margin: 12px 0;
+  height: 2px;
+  border: none;
+  border-top: 1px solid #a3a3a3;
+}
+
+
+.follow-section {
+  background-color: #fcf5f0;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Times New Roman';
+}
+
+.follow-section h2 {
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  color: #803d00;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.follow-section p {
+  font-size: 17px;
+  color: #6a5b5b;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.social-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.social-card {
+  background-color: #fff;
+  padding: 20px 25px;
+  border-radius: 15px;
+  width: 370px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  height:220px;
+}
+.social-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 7px;
+  margin-top:6px;
+}
+
+.social-card h3 {
+  font-size: 24px;
+ color: rgba(139, 69, 19, 1);
+  margin-bottom: 1px;
+}
+
+.social-card p {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.followers {
+  display: block;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.follow-btn {
+  background-color: #f5eee8;
+  color: #3a3a3a;
+  border: none;
+  padding: 5px 25px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+
+.follow-btn:hover {
+  background-color: #e8dfd6;
+}
+.follow-img
+{
+  width:10px;
+}
+
+.instagram-section {
+  background-color: #fcf5f0;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+}
+
+.instagram-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 90px;
+  margin-bottom: 70px;
+
+  
+}
+
+.insta-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  overflow: hidden;
+  text-align: left;
+  width: 340px;
+  
+}
+
+.insta-header {
+  padding: 8px 12px;
+}
+
+.insta-logo {
+  width: 20px;
+  height: 20px;
+}
+
+.insta-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.insta-content {
+  padding: 10px 12px 16px;
+}
+
+.insta-content p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.insta-actions {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #444;
+}
+
+.insta-actions span {
+  display: flex;
+  font-size: 12px;
+  align-items: center;
+  gap: 6px;
+}
+
+.cta-section {
+  background-color: #8c4c1c;
+  padding: 30px 0px ;
+  color: white;
+  width: 100%;
+  margin-bottom:-60px;
+}
+
+.cta-section h2 {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  font-size: 20px;
+  margin-bottom: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding:10px 10px;
+}
+
+.btn-light{
+  padding: 27px 15px;
+  border-radius: 15px;
+  border: none;
+  font-size: 22px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s ease;
+  height: 40px;
+
+}
+.btn-dark {
+  padding: 27px 35px;
+  border-radius: 15px;
+  border-style: solid;
+  border-color: rgba(153, 143, 85, 0.868);
+  font-size: 22px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  cursor: pointer;
+  display: flex;
+  background-color: #b9784d;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s ease;
+  height: 40px;
+}
+
+.btn-light {
+  background-color: #fff;
+  color: #3a3a3a;
+  border: 1px solid #ccc;
+}
+
+.btn-light:hover {
+  background-color: #d6d2ce;
+}
+
+.btn-dark {
+  background-color: #6c3b1a;
+  color: white;
+}
+
+.btn-dark:hover {
+  background-color: #854923 !important;
+}
+@media (max-width: 768px) {
+  .operating-hours-wrapper {
+    margin: 0 20px; 
+  }
+  
+  .operating-hours,
+  .important-notes {
+    margin-bottom: 25px; 
+  }
+}
+@media (max-width: 768px) {
+  .submit-btn-wrapper {
+    justify-content: flex-end; 
+  }
+}

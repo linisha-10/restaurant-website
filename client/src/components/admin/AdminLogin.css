@@ -1,0 +1,338 @@
+.admin-login {
+  position: relative;
+  height: 100vh;
+  background: url("../../assets/restaurant-bg2.jpg") no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.admin-login::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: inherit;
+  filter: blur(5px); 
+  z-index: 0;
+  transform: scale(1.1); 
+}
+
+.admin-login-overlay {
+  position: relative;
+  z-index: 1;
+  width: 500px;
+  padding: 40px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeSlideIn 1.2s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.admin-login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.admin-login-logo img {
+  height: 80px;
+  margin-left: 30px;
+
+}
+
+.admin-login-form h2 {
+  font-family:'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 40px;
+  color: #7d4d36;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.input-wrapper {
+  position: relative;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-wrapper label {
+  font-family: 'Times New Roman', Times, serif;
+  display: block;
+  margin-bottom: 6px;
+  margin-left: 4px;
+  font-weight: lighter;
+  font-size: 19px;
+  color: #3a1c0d;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 44px 12px 42px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #6d2f08;
+  background-color: white;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+  border-color: #b9742d;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  margin-top: 12px;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #888;
+  pointer-events: none;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  margin-top: 16px;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.forgot-password a {
+  font-size: 15px;
+  color: #964B00;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.admin-login-form button {
+  width: 100%;
+  padding: 14px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 20px;
+  background-color: #ba0f0f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.admin-login-form button:hover {
+  background-color: #9f2f2f;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.reset-password-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.reset-password-box {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  padding: 30px 40px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(12px);
+  animation: fadeIn 0.3s ease-in-out;
+  text-align: center;
+}
+
+.reset-password-box .admin-login-logo img {
+  width: 55px;
+  margin-bottom: 10px;
+}
+
+.reset-password-box .admin-login-form {
+  text-align: left;
+}
+
+.reset-password-box .admin-login-form h2 {
+  text-align: center;
+  color: #5a2b0c;
+}
+
+.reset-password-box input {
+  background: white;
+}
+.reset-password-box .admin-login-logo img {
+  width: 80px; 
+  margin-bottom: 20px;
+}
+
+.reset-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.reset1-btn {
+  background-color: #b30000;
+  color: white;
+  border: none;
+  flex: 1;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.reset-btn:hover {
+  background-color: #990000;
+}
+
+.cancel2-btn {
+  background-color: transparent;
+  color: #e3d9d9;
+  flex: 1;
+  border-radius: 8px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel2-btn:hover {
+  background-color: #cbcaca;
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  .admin-login-overlay {
+    width: 90%;
+    max-width: 400px;
+    padding: 30px 25px;
+  }
+
+  .admin-login-logo img {
+    height: 70px;
+    margin-left: 0;
+  }
+
+  .admin-login-form h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .input-wrapper input {
+    padding: 10px 40px 10px 38px;
+    font-size: 14px;
+  }
+
+  .input-icon {
+    font-size: 14px;
+    left: 12px;
+  }
+
+  .toggle-password {
+    right: 12px;
+    font-size: 16px;
+  }
+
+  .reset-password-box {
+    width: 95%;
+    padding: 25px 20px;
+    max-width: 380px;
+  }
+
+  .reset-password-box .admin-login-logo img {
+    width: 70px;
+    margin-bottom: 15px;
+  }
+
+  .reset-password-box h2 {
+    font-size: 28px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .admin-login-overlay {
+    padding: 25px 20px;
+  }
+
+  .admin-login-form h2 {
+    font-size: 28px;
+  }
+
+  .input-wrapper label {
+    font-size: 16px;
+  }
+
+  .reset-password-box {
+    padding: 20px 15px;
+  }
+
+  .reset-password-box h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .reset-password-box .admin-login-logo img {
+    width: 60px;
+  }
+
+  .input-wrapper {
+    margin-bottom: 15px;
+  }
+}
+

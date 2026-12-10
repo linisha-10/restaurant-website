@@ -1,0 +1,688 @@
+.admin-reservations-container {
+  margin-right: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  font-family:'Times New Roman', Times, serif;
+}
+.total-res{
+  font-family: 'Times New Roman', Times, serif;
+  margin-top: 20px;
+  font-size: 32px;
+  width: 500px;
+  margin-right: 1050px;
+}
+
+.admin-reservations-container h1 {
+  font-size: 2.5rem;
+  color: #6b2c1a;
+  margin-bottom: 0.5rem;
+}
+
+.admin-reservations-container p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.search-input {
+  margin-top: 34px;
+  width: 800px;
+  height: 60px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  border-radius: 8px;
+  background-color:  #faf0e9;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.reservation-table {
+    margin-right: 450px;
+table-layout: fixed;
+  border-collapse: collapse;
+  background-color: #fffefc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.reservation-table th {
+  background-color: #fef3e9;
+  text-align: left;
+  padding: 16px;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: lighter;
+  font-size: 21px;
+}
+
+.reservation-table td {
+  font-family: 'Times New Roman', Times, serif;
+  padding: 14px 16px;
+  font-size: 17px;
+  color: #333;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.delete-btn {
+  background-color: #d9534f;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c9302c;
+}
+
+@media (max-width: 768px) {
+  .reservation-table,
+  .search-input {
+    width: 100%;
+  }
+
+  .reservation-table th,
+  .reservation-table td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .admin-reservations-container h1 {
+    font-size: 2rem;
+  }
+}
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.pagination-btn {
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: serif;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.pagination-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pagination-info {
+  font-family: serif;
+  font-size: 18px;
+  color: black;
+}
+.search-bar-container {
+  width: 1100px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 2rem;
+  margin-right: 450px;
+  align-items: center;
+}
+
+.date-input {
+  font-family: 'Times New Roman', Times, serif;
+  height: 60px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #faf0e9;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+
+}
+
+.search-input-wrapper {
+  position: relative;
+  width: 820px;
+   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.search-input-with-icon {
+  width: 100%;
+  padding: 14px 14px 14px 44px;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: #faf0e9;
+  height: 60px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 18px;
+}
+
+
+.clear-btn {
+  height: 60px;
+  padding: 0 24px;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background-color: #b33430;
+}
+.manage-table-btn {
+  padding: 10px 19px;
+  background-color: #a00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 30px;
+  cursor: pointer;
+  margin-left: 500px;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 17px;
+  font-weight: lighter;
+}
+.manage-table-btn:hover{
+    background-color: rgb(189, 33, 33);
+
+}
+.availability-panel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.availability-panel {
+  background: #fff7f0;
+  border: 2px solid #a00;
+  border-radius: 12px;
+  padding: 24px;
+  width: 700px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.availability-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.availability-table th,
+.availability-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: lighter;
+}
+
+.close-panel-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #a00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.availability-panel {
+  position: relative;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 700px;
+  margin: auto;
+}
+.slots-heading{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 26px;
+  font-weight: lighter;
+  margin-bottom: 30px;
+  margin-top: 10px;
+}
+.slot-add{
+  width: 90px;
+  border: none;
+  background-color: rgb(244, 103, 103);
+  color: white;
+  border-radius: 7px;
+  font-size: 175x;
+}
+tbody td{
+  font-family: 'Times New Roman', Times, serif;
+}
+.slot-edit{
+  width:70px;
+  height: 29px;
+  border-radius: 4px;
+  border: none;
+  margin-right: 10px;
+  background-color: #efecec;
+}
+.slot-delete{
+  width:70px;
+  height: 29px;
+  border-radius: 4px;
+  border: none;
+  background-color: rgb(204, 41, 41);
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+
+}
+.slot-save{
+  width:70px;
+  height: 29px;
+  border-radius: 4px;
+  border: none;
+  background-color: rgb(33, 143, 117);
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  
+}
+.no-reservations-message {
+  text-align: center;
+  padding: 60px 20px;
+  color: #777;
+  font-family: 'serif';
+  font-size: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 768px) {
+
+.date-input ,.clear-btn{
+    display: none !important;
+  }
+.admin-reservations-container {
+    margin-right: 0;
+    padding: 10px !important; 
+      width: 100%;
+    box-sizing: border-box;
+  }
+  .reservation-table-wrapper {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding: 0 !important;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .total-res {
+    font-size: 26px;
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+    text-align: left;
+    padding: 0 10px;
+  }
+
+  .search-bar-container {
+    width: 100%;
+    margin-right: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .search-input-wrapper {
+    flex: 2;
+    position: relative;
+  }
+
+ .manage-table-btn {
+    width: auto;
+    font-size: 12px;
+    padding: 10px 10px;
+    margin-left: auto;
+    margin-right: 10px;
+    margin-bottom: 15px;
+    align-self: flex-end;
+  }
+
+  .reservation-table {
+    min-width: 800px ;
+    margin-right: 0;
+  }
+  .reservation-table tr {
+    height: 48px; 
+  }
+.reservation-table colgroup col {
+    width: 90px !important;
+    min-width: 90px !important; 
+  }
+.reservation-table th {
+    font-size: 17px !important; 
+    padding: 10px 8px !important;
+     height: 62px !important;
+  }
+
+  .reservation-table td {
+    font-size: 13px !important; 
+    height: 72px !important;
+
+ }
+  
+  .pagination-wrapper {
+    gap: 10px;
+    margin-top: 20px;
+    padding: 0 10px;
+  }
+
+  .pagination-btn {
+    padding: 8px 15px;
+  }
+
+  .reservation-table td:last-child {
+    padding: 8px 10px !important;
+    width: 60px !important;
+    min-width: 60px !important;
+    text-align: center;
+  }
+
+  .reservation-table td:last-child button {
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+  .reservation-table td:last-child img {
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    min-height: 20px !important;
+    display: block !important;
+  }
+
+  .reservation-table td:last-child {
+    position: sticky;
+    right: 0;
+    background: #fffefc; 
+    box-shadow: -2px 0 5px rgba(0,0,0,0.05);
+    z-index: 1;
+  }
+}
+@media (max-width: 768px) {
+  .availability-panel form {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+    margin-bottom: 12px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .availability-panel input[type="date"],
+  .availability-panel input[type="number"] {
+    min-width: 80px;
+    width: auto;
+    flex: 1 0 auto;
+    font-size: 12px;
+    padding: 6px 8px;
+    height: 34px;
+  }
+
+  .slot-add {
+    width: auto;
+    min-width: 60px;
+    font-size: 12px;
+    padding: 0 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .slot-edit,
+  .slot-delete,
+  .slot-save {
+    width: 50px;
+    height: 24px;
+    font-size: 11px;
+    padding: 0 3px;
+    margin-right: 3px;
+    display: inline-block;
+  }
+
+  .availability-table td {
+    padding: 6px 4px !important;
+    font-size: 12px !important;
+  }
+
+  .availability-table th {
+    font-size: 13px !important;
+    padding: 8px 4px !important;
+  }
+    .reservation-table td:nth-last-child(2)
+  {
+    min-width: 100px !important;
+    padding: 8px 12px !important;
+    white-space: normal !important; 
+    word-break: break-word; 
+    line-height: 1.4; 
+  }
+
+  .reservation-table td:nth-last-child(2) select {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 14px !important;
+    padding: 6px 8px !important;
+  }
+  .reservation-table td:last-child {
+    min-width: 60px !important;
+    padding: 8px 10px !important;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .availability-panel form {
+    gap: 4px;
+  }
+
+  .availability-panel input[type="date"],
+  .availability-panel input[type="number"] {
+    min-width: 70px;
+    font-size: 11px;
+    padding: 5px 6px;
+    height: 32px;
+  }
+
+  .slot-add {
+    min-width: 50px;
+    font-size: 11px;
+  }
+
+  .slot-edit,
+  .slot-delete,
+  .slot-save {
+    width: 45px;
+    height: 22px;
+    font-size: 10px;
+  }
+    .reservation-table td:last-child {
+    width: 50px !important;
+    min-width: 50px !important;
+  }
+  
+  .reservation-table td:last-child img {
+    width: 18px !important;
+    height: 18px !important;
+  }
+    .total-res {
+    font-size: 26px;
+  }
+
+  .reservation-table th,
+  .reservation-table td {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .pagination-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .slots-heading {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .manage-table-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+.no-reservations-message h3 {
+  color: #888;
+  font-family: serif;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  margin: 0;
+  max-width: 100%;
+}
+@media (max-width: 768px) {
+  .no-reservations-message h3 {
+    padding: 15px;
+    max-width: 90%;
+  }
+}
+@media (max-width: 768px) {
+  .search-bar-container {
+    width: 100%;
+    margin-right: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px;
+    margin-bottom: 15px;
+  }
+
+  .search-input-wrapper {
+    flex: 1;
+    min-width: 0; 
+  }
+  .date-input {
+    display: block !important;
+    width: 120px;
+    height: 44px;
+    padding: 8px;
+    font-size: 14px;
+    margin: 0;
+  }
+  .clear-btn {
+    display: block !important;
+    width: auto;
+    height: 44px;
+    padding: 0 12px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .search-input-with-icon {
+    height: 44px;
+    padding: 8px 8px 8px 36px;
+    font-size: 14px;
+  }
+
+  .search-icon {
+    font-size: 16px;
+    left: 10px;
+  }
+
+  .manage-table-btn {
+    margin-left: auto;
+    margin-right: 10px;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar-container {
+    gap: 6px;
+  }
+
+  .date-input {
+    width: 110px;
+    height: 40px;
+    padding: 6px;
+    font-size: 13px;
+  }
+
+  .clear-btn {
+    height: 40px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .search-input-with-icon {
+    height: 40px;
+    padding: 6px 6px 6px 32px;
+  }
+
+  .search-icon {
+    font-size: 15px;
+    left: 8px;
+  }
+}
+.no-reservations-message {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+@media (max-width: 768px) {
+  .no-reservations-message {
+    position: static;
+    transform: none;
+    padding: 60px 20px;
+    animation: fadeIn 0.4s ease-in-out;
+  }
+}
