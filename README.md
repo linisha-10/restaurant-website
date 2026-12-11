@@ -122,11 +122,3 @@ npm install
 npm run dev
 ```
 The website opens at `http://localhost:5173`.
-
----
-
-## 👩‍💻 Author
-
-**Linisha A**
-- GitHub: [@linisha-10](https://github.com/linisha-10)
-- LinkedIn: [linisha10](https://www.linkedin.com/in/linisha10/)
